@@ -6,9 +6,9 @@
 
 <p align="center"><img src="screenshots/shot_01.png" width="720"><br><em>القائمة الرئيسية</em></p>
 
-<p align="center"><img src="screenshots/shot_02.png" width="720"><br><em>حوار في مهمة</em></p>
+<p align="center"><img src="screenshots/shot_02.png" width="720"><br><em>شاشة الخيارات</em></p>
 
-<p align="center"><img src="screenshots/shot_03.png" width="720"><br><em>شاشة الخيارات</em></p>
+<p align="center"><img src="screenshots/shot_03.png" width="720"><br><em>حوار في مهمة</em></p>
 
 <!--/SCREENS-->
 
