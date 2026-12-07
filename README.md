@@ -1,5 +1,18 @@
 # تعريب Call of Duty: Modern Warfare 3 (2011) | Arabic Localization for Call of Duty: Modern Warfare 3 (2011)
 
+<!--SCREENS-->
+
+## لقطات | Screenshots
+
+<p align="center"><img src="screenshots/shot_01.png" width="720"><br><em>القائمة الرئيسية</em></p>
+
+<p align="center"><img src="screenshots/shot_02.png" width="720"><br><em>حوار في مهمة</em></p>
+
+<p align="center"><img src="screenshots/shot_03.png" width="720"><br><em>شاشة الخيارات</em></p>
+
+<!--/SCREENS-->
+
+
 ## بالعربية
 
 أداة وترجمة عربية لنصوص طور القصة (القوائم، الحوار، الترجمة أسفل الشاشة، الواجهة) في **Call of Duty: Modern Warfare 3 (2011)** على الحاسوب. تعمل الأداة بتعديل نسختك المثبتة في مكانها، وتغيّر الخط ليدعم العربية بحروفها المتصلة.
