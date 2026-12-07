@@ -1,0 +1,8 @@
+// so_stealth_prague.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+SO_STEALTH_PRAGUE_OBJ_1=اجمع المتمردين في طريقك إلى الاستخراج
+SO_STEALTH_PRAGUE_CIVS_RESCUED=منقذون
+SO_STEALTH_PRAGUE_KILLS_STEALTH=قتلات متخفية
+SO_STEALTH_PRAGUE_HEAD_SHOTS=إصابات رأس
+SO_STEALTH_PRAGUE_UI_CIVS_RESCUED=منقذون:
+SO_STEALTH_PRAGUE_UI_KILLS_STEALTH=قتلات متخفية: 
+SO_STEALTH_PRAGUE_UI_HEAD_SHOTS=إصابات رأس:

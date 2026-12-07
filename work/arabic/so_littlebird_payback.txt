@@ -1,0 +1,17 @@
+// so_littlebird_payback.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+SO_LITTLEBIRD_PAYBACK_C4_HINT=اضغط ^3[{+attack}]^7 لتفجير C4
+SO_LITTLEBIRD_PAYBACK_EXIT_HELI=اضغط ^3[{+activate}]^7 للخروج
+SO_LITTLEBIRD_PAYBACK_CRASH_SITE=حدد موقع تحطم برافو
+SO_LITTLEBIRD_PAYBACK_EXIT=اذهب إلى نقطة الاستخراج.
+SO_LITTLEBIRD_PAYBACK_DRUGS=حدد جميع المخدرات ودمرها.
+SO_LITTLEBIRD_PAYBACK_GRENADE_HINT=اضغط ^3 [{+actionslot 3}] ^7 لقاذف القنابل
+SO_LITTLEBIRD_PAYBACK_LZ=ابحث عن منطقة هبوط آمنة وتقدم راجلا.
+SO_LITTLEBIRD_PAYBACK_EXPLO_KILLS=قتلات الانفجار
+SO_LITTLEBIRD_PAYBACK_SNIPE_KILLS=قتلات القنص
+SO_LITTLEBIRD_PAYBACK_SNIPE_KILLS_MENU=قتلات القنص: 
+SO_LITTLEBIRD_PAYBACK_EXPLO_KILLS_MENU=قتلات الانفجار: 
+SUBTITLE_SO_LB_PAYBACK_HQR_C4INPLACE112=^2أوفرلورد: ^7C4 في مكانه. انفجره!
+SUBTITLE_SO_LB_PAYBACK_HQR_CHARGEPLANTED113=^2أوفرلورد: ^7الشحنة مثبتة. اضغط الزناد.
+SUBTITLE_SO_LB_PAYBACK_HQR_BLOWTHEC4114=^2أوفرلورد: ^7افجر C4!
+SUBTITLE_SO_LB_PAYBACK_HQR_HITTHECLACKER115=^2أوفرلورد: ^7اضغط الزناد!
+SUBTITLE_SO_LB_PAYBACK_HQR_DETONATE116=^2أوفرلورد: ^7فجر الشحنة الآن!

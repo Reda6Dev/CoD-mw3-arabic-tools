@@ -1,0 +1,2 @@
+// sp_paris_a.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+AC130_DO_NOT_ENGAGE=لم تحصل على إذن إطلاق النار. المهمة فشلت.

@@ -1,0 +1,2 @@
+// patch_specialops.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+SO_STEALTH_PRAGUE_COLLECT_CIVILIAN=^3[{+activate}]^7 تعال معي.

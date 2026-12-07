@@ -1,0 +1,2 @@
+// patch_so_escape_hamburg.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+SO_ESCAPE_HAMBURG_HINT_LAZE_TARGET=اضغط^3 [{+actionslot 3}] ^7لتحديد هدف للدبابة.\nاستخدم^3 [{+attack}] ^7لتأكيد الهدف.

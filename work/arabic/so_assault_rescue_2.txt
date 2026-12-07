@@ -1,0 +1,15 @@
+// so_assault_rescue_2.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+SO_ASSAULT_RESCUE_2_OBJ_1_C4=ضع C-4 على باب قبو موقع البناء
+SO_ASSAULT_RESCUE_2_OBJ_1=عطل دفاعات مضادة للطائرات من مهاجمة AC-130
+SO_ASSAULT_RESCUE_2_OBJ_2=تجاوز قفل الأمن في المدخل الرئيسي
+SO_ASSAULT_RESCUE_2_LAPTOP1_STATUS=تعطيل الطيران
+SO_ASSAULT_RESCUE_2_LAPTOP2_STATUS=فتح المدخل الرئيسي
+SO_ASSAULT_RESCUE_2_OBJ_3=تسلل عبر المدخل الرئيسي
+SO_ASSAULT_RESCUE_2_TIMER_OBJ1=إطلاق: 
+SO_ASSAULT_RESCUE_2_TIMER_OBJ1_A=اصطدام: 
+SUBTITLE_SO_ASLT_RESCUE2_HQR_SAMSITES12=^2أوفرلورد: ^7مواقع SAM تستهدف دعمنا الجوي. عطلوها قبل أن تُغلق.
+SUBTITLE_SO_ASLT_RESCUE2_HQR_MISSLES13=^2أوفرلورد: ^7صواريخ في الهواء! أكرر، صواريخ في الهواء!
+SUBTITLE_SO_ASLT_RESCUE2_PLT_BRACE14=^2طيار AC-130: ^7صواريخ قادمة. استعدوا للارتطام!
+SUBTITLE_SO_ASLT_RESCUE2_HQR_SYSTEMSDOWN15=^2أوفرلورد: ^7نظام الدفاع متوقف. عمل جيد.
+SUBTITLE_SO_ASLT_RESCUE2_HQR_SECURITYLOCK15_1=^2أوفرلورد: ^7يوجد قفل أمني على المدخل الرئيسي. عليكم تجاوز الباب للمضي.
+SUBTITLE_SO_ASLT_RESCUE2_HQR_NICEWORK16=^2أوفرلورد: ^7عمل جيد. مسموح لكم بالتقدم.

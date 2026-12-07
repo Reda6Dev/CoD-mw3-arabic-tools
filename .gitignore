@@ -1,0 +1,15 @@
+*.ff
+*.iwd
+*.iwi
+*.bak*
+*.orig
+*.old
+__pycache__/
+*.pyc
+game_path.txt
+log.txt
+work/english/
+work/output/
+build/
+dist/
+release_exe/

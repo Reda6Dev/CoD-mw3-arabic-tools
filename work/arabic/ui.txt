@@ -1,0 +1,17 @@
+// ui.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+KILLSTREAKS_JUGGERNAUT=Juggernaut
+SO_SURVIVAL_CHAOS_MODE_CAPS=CHAOS
+SO_SURVIVAL_CHAOS_MODE_DESC=Blast your way through an onslaught of enemies
+SO_SURVIVAL_CHAOS_DEFAULT_DESC=Battle a constant stream of enemies
+SO_SURVIVAL_COMBO_CAPS=COMBO
+SO_SURVIVAL_LB_CHAOS_CAP=SOLO CHAOS
+SO_SURVIVAL_LB_CHAOS_TEAM_CAP=TEAM CHAOS
+SO_SURVIVAL_CHAOS_PRE=Chaos:
+SO_SURVIVAL_CHAOS_DOME_DESC=Survival of the fittest!  Enemies are coming from everywhere.
+SO_SURVIVAL_CHAOS_PARIS_DESC=Attempt to survive relentless attacks from enemies in the streets of Paris.
+SO_SURVIVAL_CHAOS_VILLAGE_DESC=Battle through an onslaught of enemies in the village.
+SO_SURVIVAL_CHAOS_UNDERGROUND_DESC=Fight through the trainyard as enemies attempt to stop you.
+SO_SURVIVAL_OPTION_DLC=DLC content
+SO_SURVIVAL_OPTION_ON_DISK=On Disk Content
+SO_SURVIVAL_OPTION_CHOOSE_CONTENT=Choose Content Pack
+SO_SURVIVAL_CHAOS_PICKUP_BONUS_POINTS=Press [{+activate}] For Bonus Pickup: +5000
